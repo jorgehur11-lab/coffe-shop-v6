@@ -1,0 +1,48 @@
+category,name,description,price,badge
+Espresso,Espresso,A single concentrated shot pulled at high pressure. Clean finish with notes of dark chocolate and dried fig.,3.00,House Favorite
+Espresso,Double Espresso,Two shots pulled as one. Fuller body and more pronounced sweetness. The bar standard.,3.50,
+Espresso,Cortado,Equal parts espresso and warm milk. Cuts the acidity without masking the coffee.,4.00,Popular
+Espresso,Macchiato,A single shot marked with a small amount of dense steamed milk foam. Bold and brief.,3.50,
+Espresso,Flat White,Two ristretto shots with microfoam poured to the edge. Silky texture with a strong coffee forward finish.,4.50,House Favorite
+Espresso,Cappuccino,One shot with equal thirds of espresso milk and dense foam. Classic and balanced.,4.50,
+Espresso,Latte,Two shots with steamed whole milk and a thin layer of foam. Smooth and approachable.,5.00,Popular
+Espresso,Oat Latte,Two shots with steamed oat milk. Slightly sweet with a creamy body.,5.50,Popular
+Espresso,Americano,Two shots pulled long with hot water added. Clean and full in the cup.,3.50,
+Espresso,Long Black,Hot water first then two shots poured over to preserve the crema. Bolder than an Americano.,3.75,
+Espresso,Gibraltar,A small double shot latte served in a four-ounce glass. Strong ratio. Quick drink.,4.25,
+Espresso,Mocha,Two shots with steamed milk and house-made dark chocolate. Rich and not overly sweet.,5.50,
+Espresso,Dirty Chai,House-spiced chai tea base with a double shot of espresso poured in. Warm and assertive.,5.75,House Favorite
+Filter,Black Filter,Single origin pour-over brewed to order. Expect brightness and clarity in the cup.,4.50,Single Origin
+Filter,Filter of the Day,Our rotating batch brew. Ask the bar what's in today.,3.50,
+Filter,Cold Brew,Coarse ground coffee steeped for 18 hours in cold water. Smooth concentrated and low acidity.,4.75,Popular
+Filter,Nitro Cold Brew,Cold brew charged with nitrogen and poured on tap. Dense cascading texture.,5.25,Popular
+Filter,Pourover — Ethiopia,Washed Yirgacheffe. Stone fruit bergamot and a clean floral finish.,5.50,Single Origin
+Filter,Pourover — Colombia,Natural Huila. Dark cherry brown sugar and a syrupy mouthfeel.,5.50,Single Origin
+Filter,Pourover — Guatemala,Washed Antigua. Milk chocolate hazelnut and mild citrus acidity.,5.25,
+Cold Drinks,Iced Latte,Two shots over ice with cold whole milk. No sweetener added by default.,5.00,Popular
+Cold Drinks,Iced Oat Latte,Two shots over ice with cold oat milk. Clean and subtly creamy.,5.50,Popular
+Cold Drinks,Iced Americano,Two shots pulled long over ice with cold water. Crisp and direct.,4.00,
+Cold Drinks,Iced Cortado,Two ristretto shots over a small pour of cold milk and ice.,4.50,
+Cold Drinks,Iced Mocha,Two shots cold milk house chocolate and ice. A full dessert drink that doesn't apologize.,5.75,
+Cold Drinks,Sparkling Water,Still or sparkling. Ask the bar.,2.00,
+Cold Drinks,House Tonic,Espresso shot over premium tonic with a dried orange slice. Bitter bright and unexpected.,5.25,House Favorite
+Cold Drinks,Matcha Latte (Iced),Ceremonial grade matcha whisked and poured over cold oat milk and ice.,5.50,Popular
+Cold Drinks,Seasonal Agua Fresca,Fresh fruit agua fresca made in-house. Rotating with the season. Ask what's available.,4.00,Seasonal
+Pastries,Butter Croissant,Laminated in-house and baked each morning. Shatters on the outside soft in the middle.,3.50,House Favorite
+Pastries,Almond Croissant,Day-old croissant soaked in almond syrup filled with frangipane and baked again. Dense and rich.,4.25,Popular
+Pastries,Pain au Chocolat,Two dark chocolate batons tucked into laminated dough. Served warm.,4.00,Popular
+Pastries,Morning Bun,Orange-scented laminated dough rolled in cinnamon sugar. Crisp edges soft center.,4.00,
+Pastries,Cardamom Knot,Yeasted dough filled with cardamom butter twisted and baked with pearl sugar. Scandinavian and unpretentious.,3.75,House Favorite
+Pastries,Banana Bread,Dense moist and not too sweet. Made with overripe bananas and a pinch of sea salt.,3.50,
+Pastries,Seasonal Galette,Rustic open-face tart with seasonal fruit and almond cream. Changes monthly.,5.00,Seasonal
+Pastries,Dark Chocolate Cookie,Thick baked with 70% chocolate chunks and finished with flaky sea salt. One per customer.,3.25,Popular
+Pastries,Kouign-Amann,Caramelized butter cake with a crackling top. Simple brutal and worth it.,4.50,
+Sandwiches,Egg & Aged Cheddar,Scrambled egg and sharp aged cheddar on a toasted English muffin. Available until 11am.,7.50,Popular
+Sandwiches,Bacon Egg & Cheddar,Same as above with two strips of thick-cut bacon. Ask for hot sauce.,8.50,House Favorite
+Sandwiches,Avocado Toast,Sourdough toast with smashed avocado lemon flaky salt and chili flake. Add a poached egg for $2.,8.00,Popular
+Sandwiches,Smoked Salmon Bagel,Everything bagel with cream cheese smoked salmon capers red onion and dill.,10.50,
+Sandwiches,Ham & Gruyère,Thinly sliced ham and aged Gruyère on a toasted baguette with whole grain mustard.,9.50,House Favorite
+Sandwiches,Mushroom & Brie,Sautéed wild mushrooms with brie on sourdough. Served open face. Vegetarian.,9.00,
+Sandwiches,Turkey & Swiss,Sliced turkey swiss cheese arugula and mayo on multigrain. Clean and unfussy.,9.00,
+Sandwiches,Caprese,Fresh mozzarella heirloom tomato basil and a drizzle of good olive oil on ciabatta. Seasonal.,8.50,Seasonal
+Sandwiches,Prosciutto & Fig,Prosciutto di Parma with fig jam brie and arugula on a toasted roll.,11.00,House Favorite

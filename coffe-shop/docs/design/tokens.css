@@ -1,0 +1,215 @@
+/*
+ * SUR01 Design Tokens
+ * Tailwind CSS v4 compatible — import in globals.css via @import
+ * All values expressed as CSS custom properties under @theme
+ */
+
+@theme {
+
+  /* ─── Color Palette ─────────────────────────────────────────────── */
+
+  /* Blacks & Darks */
+  --color-sur-black:     #0c0b09;
+  --color-sur-void:      #080705;
+  --color-sur-dark:      #141210;
+  --color-sur-charcoal:  #1e1c18;
+  --color-sur-pitch:     #252320;
+
+  /* Stone & Concrete */
+  --color-sur-concrete:  #2d2b27;
+  --color-sur-stone:     #4a4640;
+  --color-sur-pebble:    #5c5750;
+  --color-sur-warm-gray: #7a7268;
+  --color-sur-ash:       #b0a99e;
+
+  /* Creams & Lights */
+  --color-sur-fog:       #d8d2c8;
+  --color-sur-linen:     #ede8de;
+  --color-sur-cream:     #f0ebe0;
+  --color-sur-white:     #faf7f2;
+
+  /* Amber / Wood — Primary Brand Accent */
+  --color-sur-amber:     #c8813a;
+  --color-sur-amber-dim: #a36728;
+  --color-sur-amber-glow:#e8973f;
+  --color-sur-gold:      #e8a428;
+  --color-sur-bronze:    #8b5e35;
+  --color-sur-copper:    #a0632c;
+  --color-sur-espresso:  #3d2414;
+
+  /* Semantic */
+  --color-sur-bg:        var(--color-sur-dark);
+  --color-sur-surface:   var(--color-sur-charcoal);
+  --color-sur-border:    var(--color-sur-concrete);
+  --color-sur-text:      var(--color-sur-cream);
+  --color-sur-text-muted:var(--color-sur-warm-gray);
+  --color-sur-accent:    var(--color-sur-amber);
+
+  /* ─── Typography ────────────────────────────────────────────────── */
+
+  /* Font families — loaded via next/font in layout.tsx */
+  --font-display:  'Playfair Display', Georgia, serif;
+  --font-serif:    'Cormorant Garamond', 'Times New Roman', serif;
+  --font-sans:     var(--font-geist-sans), 'Helvetica Neue', sans-serif;
+  --font-mono:     var(--font-geist-mono), 'Courier New', monospace;
+  --font-label:    var(--font-geist-sans), 'Helvetica Neue', sans-serif;
+
+  /* Font sizes — fluid type scale */
+  --text-2xs:  0.625rem;   /* 10px — micro labels */
+  --text-xs:   0.75rem;    /* 12px */
+  --text-sm:   0.875rem;   /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg:   1.125rem;   /* 18px */
+  --text-xl:   1.25rem;    /* 20px */
+  --text-2xl:  1.5rem;     /* 24px */
+  --text-3xl:  1.875rem;   /* 30px */
+  --text-4xl:  2.25rem;    /* 36px */
+  --text-5xl:  3rem;       /* 48px */
+  --text-6xl:  3.75rem;    /* 60px */
+  --text-7xl:  4.5rem;     /* 72px */
+  --text-8xl:  6rem;       /* 96px */
+  --text-9xl:  8rem;       /* 128px */
+
+  /* Font weights */
+  --font-weight-light:    300;
+  --font-weight-regular:  400;
+  --font-weight-medium:   500;
+  --font-weight-semibold: 600;
+  --font-weight-bold:     700;
+  --font-weight-black:    900;
+
+  /* Letter spacing */
+  --tracking-tightest: -0.04em;
+  --tracking-tighter:  -0.02em;
+  --tracking-tight:    -0.01em;
+  --tracking-normal:    0em;
+  --tracking-wide:      0.04em;
+  --tracking-wider:     0.08em;
+  --tracking-widest:    0.2em;
+  --tracking-label:     0.14em;  /* QUIET ENERGY style */
+
+  /* Line heights */
+  --leading-none:    1;
+  --leading-tightest:1.05;
+  --leading-tight:   1.15;
+  --leading-snug:    1.3;
+  --leading-normal:  1.5;
+  --leading-relaxed: 1.65;
+  --leading-loose:   1.8;
+
+  /* ─── Spacing Scale ─────────────────────────────────────────────── */
+
+  --space-px:   1px;
+  --space-0:    0;
+  --space-0-5:  0.125rem;  /* 2px */
+  --space-1:    0.25rem;   /* 4px */
+  --space-1-5:  0.375rem;  /* 6px */
+  --space-2:    0.5rem;    /* 8px */
+  --space-3:    0.75rem;   /* 12px */
+  --space-4:    1rem;      /* 16px */
+  --space-5:    1.25rem;   /* 20px */
+  --space-6:    1.5rem;    /* 24px */
+  --space-8:    2rem;      /* 32px */
+  --space-10:   2.5rem;    /* 40px */
+  --space-12:   3rem;      /* 48px */
+  --space-16:   4rem;      /* 64px */
+  --space-20:   5rem;      /* 80px */
+  --space-24:   6rem;      /* 96px */
+  --space-32:   8rem;      /* 128px */
+  --space-40:   10rem;     /* 160px */
+  --space-48:   12rem;     /* 192px */
+  --space-64:   16rem;     /* 256px */
+
+  /* ─── Border Radius ─────────────────────────────────────────────── */
+
+  --radius-none:  0;
+  --radius-sm:    0.125rem;  /* 2px  — sharp, industrial */
+  --radius-base:  0.25rem;   /* 4px */
+  --radius-md:    0.375rem;  /* 6px */
+  --radius-lg:    0.5rem;    /* 8px */
+  --radius-xl:    0.75rem;   /* 12px */
+  --radius-2xl:   1rem;      /* 16px */
+  --radius-full:  9999px;
+
+  /* ─── Shadows ───────────────────────────────────────────────────── */
+
+  --shadow-sm:   0 1px 2px 0 rgb(0 0 0 / 0.5);
+  --shadow-base: 0 2px 8px 0 rgb(0 0 0 / 0.6);
+  --shadow-md:   0 4px 16px 0 rgb(0 0 0 / 0.7);
+  --shadow-lg:   0 8px 32px 0 rgb(0 0 0 / 0.8);
+  --shadow-xl:   0 16px 64px 0 rgb(0 0 0 / 0.9);
+  --shadow-amber: 0 4px 24px 0 rgb(200 129 58 / 0.25);
+  --shadow-amber-lg: 0 8px 48px 0 rgb(200 129 58 / 0.35);
+  --shadow-glow: 0 0 32px 8px rgb(200 129 58 / 0.15);
+
+  /* ─── Borders ───────────────────────────────────────────────────── */
+
+  --border-width-thin:   1px;
+  --border-width-base:   1px;
+  --border-width-thick:  2px;
+  --border-color-default:  rgb(45 43 39 / 1);     /* sur-concrete */
+  --border-color-subtle:   rgb(30 28 24 / 1);     /* sur-charcoal */
+  --border-color-accent:   rgb(200 129 58 / 0.4); /* amber/40 */
+  --border-color-bright:   rgb(200 129 58 / 0.8); /* amber/80 */
+
+  /* ─── Transitions ───────────────────────────────────────────────── */
+
+  --duration-fast:    150ms;
+  --duration-base:    250ms;
+  --duration-slow:    400ms;
+  --duration-slower:  600ms;
+  --duration-slowest: 900ms;
+
+  --ease-default:  cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-in:       cubic-bezier(0.4, 0, 1, 1);
+  --ease-out:      cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out:   cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring:   cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-editorial:cubic-bezier(0.76, 0, 0.24, 1);
+
+  /* ─── Z-Index Scale ─────────────────────────────────────────────── */
+
+  --z-base:    0;
+  --z-raised:  10;
+  --z-overlay: 20;
+  --z-drawer:  30;
+  --z-modal:   40;
+  --z-toast:   50;
+  --z-tooltip: 60;
+
+  /* ─── Breakpoints ───────────────────────────────────────────────── */
+
+  --breakpoint-sm:  640px;
+  --breakpoint-md:  768px;
+  --breakpoint-lg:  1024px;
+  --breakpoint-xl:  1280px;
+  --breakpoint-2xl: 1536px;
+
+}
+
+/* ─── Global Base Styles ──────────────────────────────────────────── */
+
+:root {
+  color-scheme: dark;
+
+  /* Surface hierarchy */
+  --sur-bg:           #141210;
+  --sur-surface-1:    #1e1c18;
+  --sur-surface-2:    #252320;
+  --sur-surface-3:    #2d2b27;
+
+  /* Grain texture overlay intensity */
+  --sur-grain-opacity: 0.035;
+}
+
+/* Grain texture applied to key surfaces */
+.sur-grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
+  opacity: var(--sur-grain-opacity);
+  mix-blend-mode: overlay;
+  border-radius: inherit;
+}

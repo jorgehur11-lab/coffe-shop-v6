@@ -30,6 +30,8 @@ export function ReservationModal({ onClose }: ReservationModalProps) {
   const [date, setDate] = useState('')
   const [time, setTime] = useState('')
   const [submitted, setSubmitted] = useState(false)
+  const [loading, setLoading] = useState(false)
+  const [error, setError] = useState('')
 
   useEffect(() => {
     const handleKey = (e: KeyboardEvent) => {
@@ -44,9 +46,27 @@ export function ReservationModal({ onClose }: ReservationModalProps) {
     return () => { document.body.style.overflow = '' }
   }, [])
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    setSubmitted(true)
+    setLoading(true)
+    setError('')
+    try {
+      const res = await fetch('/api/reservations', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ name, partySize, date, time }),
+      })
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}))
+        setError(data.error ?? 'Something went wrong. Please try again.')
+        return
+      }
+      setSubmitted(true)
+    } catch {
+      setError('Could not reach the server. Check your connection.')
+    } finally {
+      setLoading(false)
+    }
   }
 
   return (
@@ -144,12 +164,15 @@ export function ReservationModal({ onClose }: ReservationModalProps) {
               <p className="font-sans text-xs text-[#4a4640] leading-relaxed">
                 We&apos;ll confirm your booking by phone. Walk-ins are also welcome, subject to availability.
               </p>
+              {error && (
+                <p className="font-sans text-xs text-[#e05a4e]">{error}</p>
+              )}
               <div className="flex gap-3 pt-1">
-                <Button type="button" variant="ghost" size="md" onClick={onClose} className="flex-1">
+                <Button type="button" variant="ghost" size="md" onClick={onClose} className="flex-1" disabled={loading}>
                   Cancel
                 </Button>
-                <Button type="submit" variant="primary" size="md" className="flex-1">
-                  Request Table
+                <Button type="submit" variant="primary" size="md" className="flex-1" disabled={loading}>
+                  {loading ? 'Sending…' : 'Request Table'}
                 </Button>
               </div>
             </form>

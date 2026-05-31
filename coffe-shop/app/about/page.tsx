@@ -24,7 +24,7 @@ export default function AboutPage() {
             Brew &amp; Co.
           </Heading>
           <p className="mt-4 font-sans text-sm text-[#b0a99e] max-w-md mx-auto leading-relaxed">
-            Ground floor of a former printworks. Bermondsey Street, SE1. We open at 7.
+            Ground floor of a former printworks. Bermondsey Street, SE1. We open at 10.
           </p>
         </div>
       </section>
@@ -191,9 +191,10 @@ export default function AboutPage() {
               </p>
               <div className="flex flex-col gap-3">
                 {[
-                  { label: 'Monday – Friday', value: '7:00 AM – 6:00 PM' },
-                  { label: 'Saturday', value: '8:00 AM – 5:00 PM' },
-                  { label: 'Sunday', value: '9:00 AM – 4:00 PM' },
+                  { label: 'Monday – Wednesday', value: '10:00 AM – 12:00 PM' },
+                  { label: 'Thursday – Friday', value: '10:00 AM – 6:00 PM' },
+                  { label: 'Saturday', value: '11:00 AM – 5:00 PM' },
+                  { label: 'Sunday', value: '12:00 PM – 4:00 PM' },
                 ].map(({ label, value }) => (
                   <div key={label} className="flex items-center justify-between py-3 border-b border-[#1e1c18]">
                     <span className="font-sans text-[10px] font-medium uppercase tracking-[0.14em] text-[#7a7268]">{label}</span>
